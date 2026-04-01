@@ -51,7 +51,7 @@ echo ""
 call_api "GET" "/pfm/get/allocation.mapping" "$TOKEN" ""
 call_api "GET" "/pfm/get/allocation.mapping?page=0&size=3&sortBy=allocId" "$TOKEN" ""
 call_api "GET" "/pfm/get/allocation.mapping/allocId/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/allocation.mapping?page=0&size=10&sortBy=allocId&description=description1" "$TOKEN" ""
+call_api "GET" "/pfm/search/allocation.mapping?page=0&size=10&sortBy=allocId" "$TOKEN" ""
 
 CREATE_DATA='{
   "allocation": "allocation1",
@@ -80,7 +80,7 @@ echo ""
 call_api "GET" "/pfm/get/investmentsandsavingsday" "$TOKEN" ""
 call_api "GET" "/pfm/get/investmentsandsavingsday?page=0&size=3&sortBy=allocId" "$TOKEN" ""
 call_api "GET" "/pfm/get/investmentsandsavingsday/Id/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/investmentsandsavingsday/allocId/1?page=0&size=10&sortBy=allocId&description=description1" "$TOKEN" ""
+call_api "GET" "/pfm/search/investmentsandsavingsday/allocId/1?page=0&size=10&sortBy=allocId" "$TOKEN" ""
 
 CREATE_DATA='{
   "allocId": 1,
@@ -205,10 +205,10 @@ echo ""
 call_api "GET" "/pfm/get/salaryexpensetracker" "$TOKEN" ""
 call_api "GET" "/pfm/get/salaryexpensetracker?page=0&size=3&sortBy=id" "$TOKEN" ""
 call_api "GET" "/pfm/get/salaryexpensetracker/id/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/salaryexpensetracker/salaryId/2?page=0&size=10&sortBy=id" "$TOKEN" ""
+call_api "GET" "/pfm/search/salaryexpensetracker/salaryId/1?page=0&size=10&sortBy=id" "$TOKEN" ""
 
 CREATE_DATA='{
-  "salaryId": 2,
+  "salaryId": 1,
   "date": "2026-03-28",
   "expenseDescription": "Office supplies",
   "expenseValue": 150,
@@ -332,14 +332,14 @@ echo ""
 call_api "GET" "/pfm/get/cc.connectedApp" "$TOKEN" ""
 call_api "GET" "/pfm/get/cc.connectedApp?page=0&size=3&sortBy=id" "$TOKEN" ""
 call_api "GET" "/pfm/get/cc.connectedApp/id/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/cc.connectedApp/ccId/2?page=0&size=5&sortBy=ccId" "$TOKEN" ""
+call_api "GET" "/pfm/search/cc.connectedApp/ccId/1?page=0&size=5&sortBy=ccId" "$TOKEN" ""
 
 CREATE_DATA='{
-  "ccId": 2,
+  "ccId": 1,
   "connectedApp": "Maya",
   "subscription": "Premium Plan",
   "autoDebit": "Enabled",
-  "amount": "499.99",
+  "amount": 499.99,
   "date": "2026-03-27",
   "remarks": "Monthly subscription auto-debited successfully",
   "addedBy": "jeff"
@@ -353,7 +353,7 @@ UPDATE_DATA='{
     "connectedApp": "Updated",
     "subscription": "Premium Plan",
     "autoDebit": "Enabled",
-    "amount": "499.99",
+    "amount": 499.99,
     "date": "2026-03-27",
     "remarks": "Monthly subscription auto-debited successfully",
     "updateBy": "jeff"
@@ -370,11 +370,11 @@ echo ""
 
 call_api "GET" "/pfm/get/cc.recordTracker" "$TOKEN" ""
 call_api "GET" "/pfm/get/cc.recordTracker?page=0&size=3&sortBy=ccRecId" "$TOKEN" ""
-call_api "GET" "/pfm/get/cc.recordTracker/ccRecId/5" "$TOKEN" ""
-call_api "GET" "/pfm/search/cc.record.tracker/ccId/2?page=0&size=5&sortBy=ccRecId" "$TOKEN" ""
+call_api "GET" "/pfm/get/cc.recordTracker/ccRecId/1" "$TOKEN" ""
+call_api "GET" "/pfm/search/cc.record.tracker/ccId/1?page=0&size=5&sortBy=ccRecId" "$TOKEN" ""
 
 CREATE_DATA='{
-  "ccId": 2,
+  "ccId": 1,
   "dateFrom": "2026-03-27",
   "dateTo": "2026-03-27",
   "dueDate": "2026-03-27",
@@ -404,10 +404,10 @@ echo ""
 call_api "GET" "/pfm/get/cc.record.expense" "$TOKEN" ""
 call_api "GET" "/pfm/get/cc.record.expense?page=0&size=3&sortBy=ccRecId" "$TOKEN" ""
 call_api "GET" "/pfm/get/cc.record.expense/ccExpId/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/cc.record.expense/ccRecId/2?page=0&size=5&sortBy=ccRecId" "$TOKEN" ""
+call_api "GET" "/pfm/search/cc.record.expense/ccRecId/1?page=0&size=5&sortBy=ccRecId" "$TOKEN" ""
 
 CREATE_DATA='{
-  "ccRecId": 2,
+  "ccRecId": 1,
   "date": "2026-03-27",
   "expenseDescription": "QQQ",
   "expenseValue": 2,
