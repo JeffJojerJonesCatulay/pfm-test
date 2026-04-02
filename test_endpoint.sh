@@ -94,7 +94,7 @@ CREATE_RESPONSE=$(echo "$CREATE_OUTPUT" | sed -n '/===JSON_START===/,/===JSON_EN
 ID=$(echo "$CREATE_RESPONSE" | grep -o '"id":[0-9]*' | cut -d: -f2)
 
 UPDATE_DATA='{
-  "marketValue": 5100,
+  "marketValue": 5100.00,
   "updateBy": "jeff"
 }'
 call_api "PUT" "/pfm/investmentsandsavingsday/update/${ID}" "$TOKEN" "$UPDATE_DATA"

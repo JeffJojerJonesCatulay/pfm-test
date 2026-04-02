@@ -2830,7 +2830,7 @@
               "bearer": [
                 {
                   "key": "token",
-                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc0NjIyMzk2LCJleHAiOjE3NzQ2MjMyMjV9.bQ19yuY7s2koOGc3c4EN-xl6wi7UJwrPm9GgxvLLEKg",
+                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc1MDk0MDkxLCJleHAiOjE3NzUwOTQ3Njh9.T9w95xEcHpVn7Vy21RtJC-Y6ywmfaYiZ-V1ji3fgB4g",
                   "type": "string"
                 }
               ]
