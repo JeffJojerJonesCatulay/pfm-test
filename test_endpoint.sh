@@ -143,12 +143,10 @@ echo "ENDPOINT | STATUS | STATUS MSG"
 echo ""
 
 call_api "GET" "/pfm/get/networth" "$TOKEN" ""
-call_api "GET" "/pfm/get/networth?page=0&size=3&sortBy=allocId" "$TOKEN" ""
+call_api "GET" "/pfm/get/networth?page=0&size=3&sortBy=id" "$TOKEN" ""
 call_api "GET" "/pfm/get/networth/id/1" "$TOKEN" ""
-call_api "GET" "/pfm/search/networth/allocId/1?page=0&size=10&sortBy=allocId" "$TOKEN" ""
 
 CREATE_DATA='{
-  "allocId": 1,
   "month": "March",
   "year": 2026,
   "value": 50000,

@@ -255,7 +255,7 @@
               "bearer": [
                 {
                   "key": "token",
-                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc1MDU0OTAyLCJleHAiOjE3NzUwNTU3Nzl9.mEDXiUF0jJRTV0wDkkp1Yc0U_JL0CL4eOZLsTsC3mqs\"",
+                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc1MDk4Mjc1LCJleHAiOjE3NzUwOTkxMTF9.aGjOSKXnEflRFYXfD1HfCWpXp6xrGQhC8IzXmyeCXZc",
                   "type": "string"
                 }
               ]
@@ -550,7 +550,7 @@
               "bearer": [
                 {
                   "key": "token",
-                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc1MDU0OTgyLCJleHAiOjE3NzUwNTU3Nzl9.bPmOcA5O80T-n_RuhD_z0I9mqoratt_3O6ZaXS1cFWs",
+                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc1MTAxNjU5LCJleHAiOjE3NzUxMDI1MzB9.caHFQX3mgL6ZgNI0_JcbECxHeKqZSA1xD3DUX85fv24",
                   "type": "string"
                 }
               ]
@@ -559,7 +559,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n  \"allocId\": 1,\r\n  \"date\": \"2026-03-28\",\r\n  \"valueAdded\": 100,\r\n  \"marketValue\": 5000,\r\n  \"addedBy\": \"jeff\"\r\n}\r\n",
+              "raw": "{\r\n  \"allocId\": 14,\r\n  \"date\": \"2026-03-28\",\r\n  \"valueAdded\": 100,\r\n  \"marketValue\": 5100,\r\n  \"addedBy\": \"jeff\"\r\n}\r\n",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1122,60 +1122,6 @@
           "response": []
         },
         {
-          "name": "/search/networth/allocId/{allocationId}",
-          "request": {
-            "auth": {
-              "type": "bearer",
-              "bearer": [
-                {
-                  "key": "token",
-                  "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZWZmIiwiaWF0IjoxNzc0Nzk2NzM5LCJleHAiOjE3NzQ3OTc2MzF9.Nrfkvkh-p5HtJBcfYuX4WtojN2tILFNW8OI5sP_UQH4",
-                  "type": "string"
-                }
-              ]
-            },
-            "method": "GET",
-            "header": [],
-            "url": {
-              "raw": "http://localhost:9010/api/v1.0.0/pfm/search/networth/allocId/1?page=0&size=5&sortBy=id",
-              "protocol": "http",
-              "host": [
-                "localhost"
-              ],
-              "port": "9010",
-              "path": [
-                "api",
-                "v1.0.0",
-                "pfm",
-                "search",
-                "networth",
-                "allocId",
-                "1"
-              ],
-              "query": [
-                {
-                  "key": "page",
-                  "value": "0"
-                },
-                {
-                  "key": "size",
-                  "value": "5"
-                },
-                {
-                  "key": "sortBy",
-                  "value": "id"
-                },
-                {
-                  "key": "month",
-                  "value": "",
-                  "disabled": true
-                }
-              ]
-            }
-          },
-          "response": []
-        },
-        {
           "name": "/networth/create/",
           "request": {
             "auth": {
@@ -1192,7 +1138,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\r\n  \"allocId\": 1,\r\n  \"month\": \"March\",\r\n  \"year\": 2026,\r\n  \"value\": 50000,\r\n  \"addedBy\": \"jeff\"\r\n}\r\n",
+              "raw": "{\r\n  \"month\": \"March\",\r\n  \"year\": 2026,\r\n  \"value\": 50000,\r\n  \"addedBy\": \"jeff\"\r\n}\r\n",
               "options": {
                 "raw": {
                   "language": "json"
