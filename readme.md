@@ -3,8 +3,7 @@
 This repository contains the **automated test scripts** for the Personal Finance Manager REST API.  
 It ensures the reliability, accuracy, and consistency of backend services by validating endpoints and workflows.
 
-⚠️ **Note:** This is a **work in progress** and part of the larger Personal Finance Manager ecosystem.  
-It serves as the dedicated repository for testing and quality assurance.
+✅ **Project Status:** Completed on **April 11, 2026**, but not limited for future enhancements, added features, and bug fixes.
 
 ## Overview
 
